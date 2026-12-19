@@ -1,52 +1,74 @@
 # MH370 Search Review
 
-**独立研究构想 · 2026-12-19 · 尚未运行声呐分析**
+**English** · [简体中文](README.zh-CN.md)
 
-Can an independent reviewer tell which parts of the historical MH370 search area have usable sonar coverage, and which observations deserve a second look? This proposed pilot starts with a published Australian review and a blinded test on known targets. It has no official affiliation and makes no claim about the aircraft’s location.
+An independent project to review historical sonar coverage in the search for Malaysia Airlines Flight MH370 and test whether AI can help specialists decide what to examine first.
 
-## 如果专家只有一小时，应该复查什么？
+**Status · Research plan, 19 December 2026.** No sonar analysis has been run here. This project has no official affiliation and makes no claim about the aircraft’s location.
 
-目标是让专家在有限时间内看见最值得核查的证据。第一版交付一张标有来源和日期的覆盖图、一份可逐条回查的异常清单，以及一份记录漏检和误报的盲测报告。任何一项都可以独立接受检验。
+## What would you review in one hour?
 
-### 为什么先从覆盖图开始
+A sonar image can show an unusual object. A coverage map can show where the sensor had a poor view. Neither tells us, on its own, where the aircraft came to rest. Our first goal is to give a reviewer three things they can check independently.
 
-澳大利亚地球科学局在 [2022 年复核报告第 8–10 页](https://www.atsb.gov.au/sites/default/files/2024-02/mh370-data-review-2022-final-report-v2.pdf) 中给出了一个适合复现的案例。以当时一个外部假说提出的位置为中心，复核请求涵盖半径 40 海里的区域。选用该案例是因为有公开的对照结果，选点本身不代表本项目认可该假说。
-
-| 报告记录 | 如何解读 |
+| Planned output | Question it should answer |
 | --- | --- |
-| 约 17,000 km² 中约 4,900 km² 有当次复核采用的第二阶段高分辨率资料 | 其余区域涉及其他团队资料或低分辨率测绘，不能据此认定未搜 |
-| 72.79 km² 缺口及低探测概率区 | 其中 71.22 km² 此前已有记录，1.57 km² 为此次新增。必须核查后续补测情况 |
-| 复核新标出 11 个目标 | 独立专家判断它们均不太可能属于飞机残骸群。异常数量本身无法证明研究有效 |
+| Dated coverage map | Where is usable imagery available, and what limits its interpretation? |
+| Ranked observations | Which features merit another look, and what else could explain them? |
+| Blinded evaluation | At the same review budget, does AI recover more known targets than simple rules? |
 
-复核方认为，在其审查过的第二阶段数据中，存在飞机残骸群的可能性很低。该结论有明确的空间和时间范围。[2026 年 12 月启动的新一轮搜寻](https://www.bernama.com/en/news.php?id=2645100) 单列时间层。只有可核实的调查范围和传感器记录才可用来更新覆盖图。
+## Start with a published review
 
-## 第一个可交付实验
+[Geoscience Australia’s 2022 review, pp. 8–10][review] examined a request covering a 40-nautical-mile radius around a proposed site. We chose this case because the report provides a map, an area breakdown and an independent assessment. The proposed site is a test case only.
 
-1. **复现一块区域。** 从[澳方数据说明](https://www.ga.gov.au/scientific-topics/marine-and-coastal/showcase/mh370-data-release)和[海洋数据门户](https://portal.ga.gov.au/persona/marine)寻找报告图 3 内的一段高分辨率测线。先检查许可、坐标系、像元大小、无数据值和采集时间。只拿到概览图时标明精度，停止精细面积计算。
-2. **把资料可得性和探测能力分开。** 每个格子分别记录可下载、仅有报告或未知，以及有效成像、低可见度、明确缺口或无法判断。低分辨率地形图只提供地形背景。保留原始测线及重叠范围，用等面积投影计算去重面积。
-3. **对照原报告。** 在相同的空间范围和数据版本下，与图 3 和表 3 比对。逐项解释差异，包括投影、栅格化、公开图层精度、补测和资料缺失。没有对应图层时，明确写出哪项无法复现。不能用空白像元推断漏搜。
-4. **输出单条证据。** 记录区域编号、调查日期、来源链接、页码或测线编号、分辨率、判定理由、反例、后续补测记录和待核问题。每条推断都能回到原始证据。
+| Published observation | What it means for this project |
+| --- | --- |
+| About 4,900 km² of the roughly 17,000 km² requested area had high-resolution Phase 2 data available to that review. | The remainder included areas surveyed by Ocean Infinity or mapped at lower resolution. A missing public layer cannot establish that an area went unsearched. |
+| The report counted 72.79 km² of gaps and areas with a lower probability of detection. | The original search recorded 71.22 km². The review identified another 1.57 km². Check later surveys before treating either figure as a current gap. |
+| Reviewers flagged 11 additional features. | An independent specialist considered all 11 unlikely to belong to an aircraft debris field. Finding more anomalies alone tells us little about performance. |
 
-## 第二个实验，检验 AI 能否减少人工工作
+The review concluded that an aircraft debris field was highly unlikely **within the Phase 2 data examined**. Preserve that boundary when citing the result. Record [the search that resumed in December 2026][resumption] separately. A search announcement alone cannot establish which seabed a sensor imaged.
 
-[ATSB 2017 年搜寻报告](https://www.atsb.gov.au/sites/default/files/investigation-reports/operational-search-for-mh370_final_3oct2017.pdf)记载了 661 处关注区域、82 处深入核查后排除与 MH370 有关的目标和 4 处沉船。报告中的数字不保证有同等数量的公开可用标签。
+## Pilot 1 · Reproduce one section of the coverage map
 
-- **先核对样本。** 从[西澳博物馆的沉船分析图 33](https://museum.wa.gov.au/maritime-archaeology-db/sites/default/files/no-322-mh370-shipwreck-analysis.pdf)追溯 IOS-002 原始测线。同一沉船的 HH0009 和 HH0009A 归为同一事件。若拿不到未标注影像，只做案例说明，不计算盲测分数。
-- **封存答案。** 独立保管目标位置，移除地名、文件名、坐标、标注圈和复查航迹提示。按地点隔离开发集与测试集，同一地点的重复扫描必须留在同一组。加入相似地形、岩石和成像伪影。
-- **公平比较。** 在相同海域比较随机抽样、局部亮度与声影规则、视觉异常检测模型。预先固定空间匹配标准，合并重复候选。每种方法只给专家看排名前 10 的目标，记录每处已知目标的名次、核实误报数、未决数和复核耗时。
-- **限制结论。** 未标注目标保留为未知。已知沉船只能检验异常筛选能力。2022 年报告附录 A 的法航 AF447 图像可供形态对照，仅凭这一张示例图无法估计飞机残骸检出率。样本少时逐例报告结果。
-- **决定是否扩大。** 只有在独立海域中，模型以相同复核工作量找到更多已知目标，或用更少时间取得相同结果，才扩大处理范围。若效果持平，保留更简单的方法，公开失败案例。
+1. **Select a survey line.** Use the [Australian data release][release] and [marine portal][portal] to locate high-resolution imagery within Figure 3 of the review. Record acquisition date, usage rights, coordinate system, pixel size and missing-data values. If only an overview is available, document its limits and stop short of precise area estimates.
+2. **Keep two fields per cell.** Record access as downloadable, report only or unknown. Separately classify imaging quality as usable, low visibility, documented gap or undetermined. Use coarse bathymetry for terrain context. Preserve overlapping passes and calculate their union in an equal-area projection.
+3. **Compare like with like.** Match extent and survey vintage before comparing with Figure 3 and Table 3. Explain differences from projection, rasterization, layer resolution or later passes. List any part that cannot be reproduced.
+4. **Trace each finding.** Attach the area ID, survey date, source URL, page or line ID, resolution, supporting observations, alternative explanations, later surveys and open questions.
 
-## 下一步该搜哪里
+**First milestone:** publish one reproducible map excerpt with a discrepancy log. If the source layers are insufficient, publish the precise missing inputs and their effect on the result.
 
-这条研究线需要额外的物理模型。先复现[卫星通信和飞行性能分析](https://www.atsb.gov.au/sites/default/files/media/5772107/ae2014054_final-first-principles-report.pdf)，再参考 [CSIRO 漂移研究](https://www.atsb.gov.au/csiro-mh370-drift-reports)。已综合漂移证据的地图不能再次作为独立卫星证据输入。
+## Pilot 2 · Test anomaly ranking without revealing the answers
 
-对每个区域分别估计飞机落入该区域的概率、此前若有残骸却未检出的概率、下一次搜索的检出能力和船时成本。对资料不足的参数给出多组假设，比较优先级是否稳定。若排名随假设反转，列出最有价值的补充数据，暂缓发布位置建议。
+The [ATSB’s 2017 operational report][operations] describes 661 areas of interest, 82 targets investigated further and ruled out as related to MH370, and four shipwrecks. These counts do not guarantee that labeled, unannotated imagery is publicly available.
 
-## 何时值得申请 API 支持
+- **Verify one example.** Trace IOS-002 from [Western Australian Museum, Figure 33][wreck] to its original survey line. Treat HH0009 and HH0009A as one wreck event. If only an annotated illustration is available, use it as a case study and exclude it from scoring.
+- **Prevent leakage.** Hold out entire sites, including repeat passes. Keep coordinates and labels with the evaluator. Remove names, annotations and follow-up track clues from model inputs. Include rocks, imaging artifacts and comparable terrain.
+- **Compare three approaches.** Rank the same area by random sampling, local brightness and acoustic-shadow rules, and a vision model. Define spatial matching and duplicate handling before scoring. Review the top ten distinct candidates per method.
+- **Report what happened.** Show each known target’s rank, misses, confirmed false alarms, unresolved observations and review time. Leave unlabeled features unresolved. Report small samples case by case.
+- **Decide whether to scale.** Expand only if the model finds more known targets for the same effort or achieves the same result faster on held-out areas. Otherwise retain the simpler method and publish the failure cases.
 
-地理计算与声呐影像分析先在本地运行。单独测量语言模型能否准确抽取报告中的范围、日期、传感器和限定条件，并给出可核对的页码。
+A shipwreck tests whether a method can surface unusual features. Aircraft debris may be scattered across a much larger area. The AF447 example in [Appendix A][review] helps compare shapes and scale, but one image cannot establish aircraft detection sensitivity.
 
-建议先人工核对 20 条记录，对照手工与模型辅助两种流程的用时、引用准确率、遗漏数和实际输入输出 token。将试点的固定开销和每条记录的增量成本分开，按计划记录数估算预算。只为被实验验证有效的部分申请支持。
+## From historical coverage to future search priorities
 
-任何未经独立复核的结果仅作为研究线索。公开报告应注明数据缺口、替代解释和不确定性，避免将可疑图像或低覆盖区域传播为失事地点。
+A later study would reproduce the [satellite and flight-performance analysis][flight] and compare it with [CSIRO debris-drift research][drift]. Track shared inputs to avoid counting drift evidence twice when a published map already incorporates it.
+
+For each area, separate the estimated probability of impact, the chance of missing debris in prior surveys, expected detection on a new pass and vessel time. Vary uncertain assumptions. If the ranking reverses, report which additional measurement would resolve the uncertainty before recommending a location.
+
+## Measure the value of language models
+
+Process sonar and geospatial data locally. In a separate trial, manually verify 20 records covering survey boundaries, dates, sensors and limitations. Compare manual and model-assisted extraction on time, citation accuracy, omissions and actual input and output tokens. Estimate fixed setup costs and per-record costs separately before requesting API support.
+
+## Contribute evidence
+
+[Open an issue][issues] with a source link, page or survey line, acquisition date, what you observed, an alternative explanation and a check someone else can repeat. Document redistribution rights before sharing imagery. Treat unverified observations as leads and avoid presenting them as a crash location.
+
+[review]: https://www.atsb.gov.au/sites/default/files/2024-02/mh370-data-review-2022-final-report-v2.pdf
+[resumption]: https://www.bernama.com/en/news.php?id=2645100
+[release]: https://www.ga.gov.au/scientific-topics/marine-and-coastal/showcase/mh370-data-release
+[portal]: https://portal.ga.gov.au/persona/marine
+[operations]: https://www.atsb.gov.au/sites/default/files/investigation-reports/operational-search-for-mh370_final_3oct2017.pdf
+[wreck]: https://museum.wa.gov.au/maritime-archaeology-db/sites/default/files/no-322-mh370-shipwreck-analysis.pdf
+[flight]: https://www.atsb.gov.au/sites/default/files/media/5772107/ae2014054_final-first-principles-report.pdf
+[drift]: https://www.atsb.gov.au/csiro-mh370-drift-reports
+[issues]: https://github.com/frinck/mh370-search-review/issues/new
