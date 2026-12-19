@@ -10,7 +10,9 @@ Two questions guide the project. **Which areas remain plausible when satellite s
 
 > **Status · 19 December 2026**
 >
-> This repository contains the research proposal and a [worked example from published tables](#first-audit). Flight reconstruction, drift modeling, original sonar analysis and AI evaluation are proposed work. We have no verified new location, official affiliation or confirmed sponsor.
+> **[Start with the 14-day search plan](SEARCH-PLAN.md)** · [13 satellite records with source pages](satcom-review.csv)
+>
+> This repository contains the research proposal, an initial satellite log review and a [worked example from published tables](#first-audit). Flight reconstruction, drift modeling, original sonar analysis and AI evaluation are proposed work. We have no verified new location, official affiliation or confirmed sponsor.
 
 ## Why revisit the records?
 

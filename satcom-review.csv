@@ -1,0 +1,14 @@
+id,utc,channel,signal,raw_bto_us,raw_bfo_hz,log_page,dst_t10_1_bto,dst_t10_1_sigma_us,dst_t10_1_bfo,review_note
+S01,2014-03-07T18:25:27.421Z,R600,logon_request,17120,142,39,unlisted,,unlisted,Ashton section 3.3 calibration example
+S02,2014-03-07T18:25:34.461Z,R1200,logon_ack,51700,273,39,anomaly,43,no,Logon transient
+S03,2014-03-07T18:28:05.904Z,R1200,access_request,12500,144,39,standard,29,yes,Check post-logon frequency treatment by study
+S04,2014-03-07T18:28:14.904Z,R1200,user_data_ack,12480,143,40,standard,29,yes,Check post-logon frequency treatment by study
+S05,2014-03-07T18:39:55.354Z,C,call_test,,88,40,absent,,yes,One burst only - check Appendix 1 for the call sequence
+S06,2014-03-07T19:41:02.906Z,R1200,interrogation_reply,11500,111,40,standard,29,yes,Hourly reply
+S07,2014-03-07T20:41:04.904Z,R1200,interrogation_reply,11740,141,40,standard,29,yes,Hourly reply
+S08,2014-03-07T21:41:26.905Z,R1200,interrogation_reply,12780,168,40,standard,29,yes,Hourly reply
+S09,2014-03-07T22:41:21.906Z,R1200,interrogation_reply,14540,204,40,standard,29,yes,Hourly reply
+S10,2014-03-07T23:15:02.032Z,C,call_release,,219,41,absent,,yes,One burst only - check Appendix 2 for the call sequence
+S11,2014-03-08T00:10:59.928Z,R1200,interrogation_reply,18040,252,41,standard,29,yes,Last routine reply in this selection
+S12,2014-03-08T00:19:29.416Z,R600,logon_request,23000,182,41,channel,63,no,Use Table 10.1 for sigma - section 5.2 gives 62
+S13,2014-03-08T00:19:37.443Z,R1200,logon_ack,49660,-2,41,anomaly,43,no,Final received aircraft burst - see separate descent analysis
