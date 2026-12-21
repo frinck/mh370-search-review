@@ -1,0 +1,21 @@
+page,table,key,source_or_group,category,table_resolution_m,file_count,area_km2
+6,1,SAS,Go Phoenix,synthetic_aperture,0.10,81100,
+6,1,MBES,Go Phoenix,multibeam_backscatter,1,130,
+6,1,SSS,Fugro Equator,side_scan,1,85,
+6,2,GA_01,Z2L8N,likely_geological,,,
+6,2,GA_02,Z2L2S,likely_geological,,,
+6,2,GA_03,Z2L14S,possibly_human_made,,,
+6,2,GA_04,Z2L5S,possibly_human_made,,,
+6,2,GA_05,Z2L24,likely_geological,,,
+6,2,GA_06,Z2L28S,likely_geological,,,
+6,2,GA_07,Z2L24,likely_geological,,,
+6,2,GA_08,Z2L2S,likely_geological,,,
+6,2,GA_09,Z2L24N,likely_geological,,,
+6,2,GA_10,Z2L8N,likely_geological,,,
+6,2,GA_11,Z2L19N,possibly_human_made,,,
+8,3,additional,gap,newly_recorded,,,1.57
+8,3,equipment,gap,instrument_problem,,,5.37
+8,3,lpd,lower_detection,data_present,,,48.91
+8,3,track,gap,track_deviation,,,0.17
+8,3,terrain,gap,terrain_avoidance,,,8.44
+8,3,shadow,gap,acoustic_shadow,,,8.33

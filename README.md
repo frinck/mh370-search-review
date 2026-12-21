@@ -8,11 +8,11 @@ On 8 March 2014, Malaysia Airlines flight MH370 disappeared on its way from Kual
 
 Two questions guide the project. **Which areas remain plausible when satellite signals, aircraft performance and debris drift are considered together? Which of those areas have been examined well enough to reduce their priority?** We use physics to constrain the possibilities and test AI on tasks where its mistakes can be measured.
 
-> **Status · 19 December 2026**
+> **Status · 21 December 2026**
 >
 > **[Start with the 14-day search plan](SEARCH-PLAN.md)** · [13 satellite records with source pages](satcom-review.csv)
 >
-> This repository contains the research proposal, an initial satellite log review and a [worked example from published tables](#first-audit). Flight reconstruction, drift modeling, original sonar analysis and AI evaluation are proposed work. We have no verified new location, official affiliation or confirmed sponsor.
+> **[First results and reproducible code](PILOT.md)** · We checked 94 satellite receptions and 20 survey report rows. A simplified scan retained 343 of 1,066 combinations after a phone-call check. Early-flight errors still exceed our criteria. No search area is ranked. Original sonar review, drift modeling and independent AI evaluation remain open. No official affiliation or confirmed sponsor.
 
 ## Why revisit the records?
 

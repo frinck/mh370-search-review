@@ -8,7 +8,7 @@
 
 Start with the long, narrow area of lower detection probability in [Geoscience Australia’s Figure 3][gafig]. Check the original observation quality and any later passes. Independently assess whether plausible flight scenarios support further review of that area. We chose this case because the report maps part of it, classifies it and gives us a specific question to resolve. The evidence does not establish it as the most likely crash site.
 
-This first pass covers published reports, a comparison of communication logs and an initial data register. Flight reconstruction, drift simulation, sonar image review and blind tests remain planned. We have no new location fix.
+Update · See the [first numerical results](PILOT.md). The sections below preserve the initial plan. Full reconstruction, ocean drift, original sonar review and blind tests are still pending.
 
 ## The first three checks
 

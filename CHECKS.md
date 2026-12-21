@@ -1,0 +1,10 @@
+# Checks defined for the first pilot
+
+These are engineering checks on published examples. The thresholds below were set with the target tables visible. They do not establish out-of-sample localization accuracy.
+
+- Match the 13 listed receptions by full UTC, channel class, BTO, BFO and page. Preserve the channel and signalling unit when detecting duplicates. Compare each C-channel call's count, extrema and rounded mean with Ashton et al. Table 6.
+- Check every GA file, contact and coverage row against Tables 1–3. The reported totals must balance exactly to the printed precision.
+- Recompute the 14 Table 2 distances to within 0.2 km of rounded values. Recover the Table 3 mean bias within 1 µs and the peak round-trip error within 0.3 km. Independently interpolate satellite positions and estimate bias from the first 11 stationary samples. Report the last six errors without fitting on them.
+- For the first three flight messages in Table 6, hold out BTO and BFO from calibration. Compare predictions to the observed values and published level-flight predictions. Use approximate heights of 0, 10 and 10 km and also report a 0–11 km sensitivity envelope. Use the more precise Tables 7–8 position at 17:07. Flag one-way slant errors above 9 km and frequency errors above 7 Hz. These comparison levels draw on the study's ground peak and frequency tolerance. Climb can violate the level-flight assumption.
+- Explore only the late arc geometry of section 6.2, with initial latitude from 4°S to 6°N at 0.25° spacing and constant speed from 375 to 500 knots at 5-knot spacing. Use a 10 km altitude, solve the southbound crossing and check the five routine BFOs from 19:41 through 00:11 against ±7 Hz. Compare end-of-log timings at fixed speed. Do not filter the cruise track by the last two BFOs.
+- No geographic rankings, probability surfaces or proposed coordinates from this pilot. The grid is a sensitivity test. Independent tracks, winds, fuel, a validated end-of-flight model, drift and dated survey-quality polygons are still required for a search decision.

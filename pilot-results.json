@@ -1,0 +1,172 @@
+{
+  "scope": "Exploratory diagnostic only. No area ranking or location estimate.",
+  "log": {
+    "rows": 94,
+    "matched": 13,
+    "calls": [
+      {
+        "n": 51,
+        "min_hz": 86,
+        "max_hz": 90,
+        "mean_hz": 87.82353
+      },
+      {
+        "n": 29,
+        "min_hz": 216,
+        "max_hz": 222,
+        "mean_hz": 217.27586
+      }
+    ],
+    "shared_times": 1
+  },
+  "ga": {
+    "files": 81315,
+    "rows": 20,
+    "contacts": 11,
+    "lines": 8,
+    "gap_km2": "23.88",
+    "lower_detection_km2": "48.91",
+    "total_km2": "72.79",
+    "later_coverage": "unverified",
+    "resolution_note": "SSS text 10 cm vs Table 1 1 m, product correspondence unknown"
+  },
+  "ground": {
+    "t2_max_km": 0.09784,
+    "t3_mean_us": -495679.29412,
+    "t3_peak_km": 17.68776,
+    "t3_row_max_delta_km": 0.20519,
+    "train_bias_us": -495681.44171,
+    "test_slant_km": [
+      -4.10338,
+      5.03477,
+      5.55335,
+      -3.22766,
+      -6.15747,
+      -3.14252
+    ],
+    "test_rmse_km": 4.67679
+  },
+  "early_flight": [
+    {
+      "utc": "2014-03-07T16:42:31.906Z",
+      "assumed_height_km": 0,
+      "slant_error_km": 5.25192,
+      "at_0km": 5.25192,
+      "at_11km": -2.78008,
+      "bfo_pred_hz": 104.78768,
+      "paper_pred_hz": 105,
+      "observed_hz": 125,
+      "bfo_error_hz": -20.21232,
+      "flag": true
+    },
+    {
+      "utc": "2014-03-07T16:55:53.407Z",
+      "assumed_height_km": 10,
+      "slant_error_km": -4.99276,
+      "at_0km": 2.2353,
+      "at_11km": -5.71549,
+      "bfo_pred_hz": 125.5561,
+      "paper_pred_hz": 125,
+      "observed_hz": 159,
+      "bfo_error_hz": -33.4439,
+      "flag": true
+    },
+    {
+      "utc": "2014-03-07T17:07:19.407Z",
+      "assumed_height_km": 10,
+      "slant_error_km": -11.24084,
+      "at_0km": -4.10394,
+      "at_11km": -11.95446,
+      "bfo_pred_hz": 130.87386,
+      "paper_pred_hz": 129.7,
+      "observed_hz": 132,
+      "bfo_error_hz": -1.12614,
+      "flag": true
+    }
+  ],
+  "acars": [
+    {
+      "utc": "2014-03-07T16:42:31.906Z",
+      "extrapolation_s": 0.0,
+      "height_km": 0.55208,
+      "mean_climb_m_s": 10.64666,
+      "slant_error_km": 6.58414,
+      "level_error_hz": -19.11595,
+      "climb_error_hz": 23.5696
+    },
+    {
+      "utc": "2014-03-07T16:55:53.407Z",
+      "extrapolation_s": 0.0,
+      "height_km": 8.43006,
+      "mean_climb_m_s": 7.86892,
+      "slant_error_km": -3.20924,
+      "level_error_hz": -34.44024,
+      "climb_error_hz": -3.20655
+    },
+    {
+      "utc": "2014-03-07T17:07:19.407Z",
+      "extrapolation_s": 36.407,
+      "height_km": 10.66944,
+      "mean_climb_m_s": 0.0061,
+      "slant_error_km": -6.67801,
+      "level_error_hz": -0.94075,
+      "climb_error_hz": -0.91688,
+      "table_slant_error_km": -14.43166,
+      "separation_km": 11.10194
+    }
+  ],
+  "late_grid": {
+    "counts": {
+      "tried": 1066,
+      "crossed": 1066,
+      "within_5_hz": 140,
+      "within_7_hz": 489,
+      "within_9_hz": 865
+    },
+    "speed_knots": {
+      "395": 2,
+      "400": 7,
+      "405": 11,
+      "410": 15,
+      "415": 18,
+      "420": 23,
+      "425": 26,
+      "430": 29,
+      "435": 32,
+      "440": 33,
+      "445": 34,
+      "450": 35,
+      "455": 36,
+      "460": 38,
+      "465": 38,
+      "470": 38,
+      "475": 38,
+      "480": 24,
+      "485": 9,
+      "490": 3
+    },
+    "call_mean_error_hz": {
+      "min": -1.34256,
+      "median": 4.78121,
+      "max": 11.65082
+    },
+    "also_within_call_7hz": 343,
+    "s12_level_bfo_pred_minus_obs_hz": {
+      "min": 67.20599,
+      "median": 73.18175,
+      "max": 81.5567
+    },
+    "s13_obs_minus_pred_us": {
+      "min": -25.75868,
+      "median": -25.74083,
+      "max": -25.72114
+    },
+    "s13_clock_period_sensitivity_us": {
+      "min": 4.24132,
+      "median": 4.25917,
+      "max": 4.27886
+    },
+    "s13_corrected_us": 18380,
+    "pair_spacing_s": 8.027
+  }
+}
