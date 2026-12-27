@@ -1,5 +1,8 @@
 # MH370 Search Review
 
+[![CI](https://github.com/frinck/mh370-search-review/actions/workflows/ci.yml/badge.svg)](https://github.com/frinck/mh370-search-review/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **English** · [简体中文](README.zh-CN.md) · [Satellite data](#satellite-data) · [Simulation plan](#simulation-plan) · [First audit](#first-audit) · [90-day pilot](#90-day-pilot) · [Contribute](#contribute)
 
 **An independent research proposal to narrow the search for MH370 by combining flight simulation, ocean drift modeling and AI-assisted review of survey evidence.**
@@ -168,3 +171,23 @@ Please respect the people aboard MH370 and their families. Keep personal informa
 [ashtonpdf]: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D2D1C4C99E7BFDE35841CFD70081114A/S037346331400068Xa.pdf/div-class-title-the-search-for-mh370-div.pdf
 [era]: https://cds.climate.copernicus.eu/datasets/reanalysis-era5-pressure-levels?tab=overview
 [ocean]: https://data.marine.copernicus.eu/product/GLOBAL_MULTIYEAR_PHY_001_030/description
+
+## Quick Start
+
+Requires **Python 3.11+** (Python standard library only; no external dependencies).
+
+```bash
+# Clone the repository
+git clone https://github.com/frinck/mh370-search-review.git
+cd mh370-search-review
+
+# Run the unit and regression test suite
+python3 -m unittest discover -v
+
+# Run the reproducible BTO/BFO diagnostic pilot
+python3 pilot.py
+```
+
+## License
+
+Released under the [MIT License](LICENSE).
